@@ -1,0 +1,11 @@
+{
+  "price": 750000,
+  "lvr": 80,
+  "rate": 6.25,
+  "rent": 680,
+  "mgmt": 7.5,
+  "holding": 4800,
+  "depr": 8500,
+  "bracket": 37,
+  "growth": 5.0
+}
